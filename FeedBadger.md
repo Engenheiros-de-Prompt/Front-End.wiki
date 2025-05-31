@@ -1,4 +1,4 @@
-# 📘 FeedBadger API — Documentação do Back-end
+# 📘 FeedBadger API — Documentação do Front-end
 
 Bem-vindo à documentação da **FeedBadger API**.
 
@@ -22,16 +22,6 @@ A API foi construída com foco em simplicidade, segurança e desempenho. Ela é 
 2. **Escolher tipo de feedback**: `positivo` 👍 ou `negativo` 👎
 3. **Ajustar sliders** de características para os valores observados
 4. **Enviar feedback**
-
----
-
-## 📚 Páginas da Wiki
-
-Use o menu lateral ou os links abaixo para navegar pela documentação detalhada:
-
-- 📩 [Endpoints de Feedback](./Endpoints-Feedback)
-- 👥 [Gerenciamento de Usuários e Times](./Usuarios-Times)
-- ⚙️ [Estrutura do Banco de Dados](./Banco-de-Dados)
 
 ---
 
