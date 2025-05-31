@@ -25,6 +25,7 @@ Bem-vindo à seção de Perguntas Frequentes do **FeedBadger**! Aqui listamos d�
 ## 3. Posso usar outro banco de dados que não seja PostgreSQL?
 
 Atualmente, o projeto é configurado para PostgreSQL. Usar outro banco pode demandar adaptações no ORM e nas configurações do backend.
+
 ## 4. Como contribuir com o projeto?
 
     Abra uma issue para discutir novas funcionalidades ou bugs.
@@ -35,10 +36,12 @@ Atualmente, o projeto é configurado para PostgreSQL. Usar outro banco pode dema
 
 ## 5. Onde encontro a documentação da API?
 
-A documentação dos endpoints está disponível na página Endpoints da API desta wiki.
+A documentação está disponível na wiki.
+
 ## 6. Como reseto os dados do banco?
 
 Você pode apagar as tabelas diretamente no banco ou executar comandos específicos do ORM para resetar o schema. Lembre-se de fazer backup se necessário.
+
 ## 7. O que fazer se o frontend não conectar ao backend?
 
     Verifique se ambos estão rodando nas portas corretas.
