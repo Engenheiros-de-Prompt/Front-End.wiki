@@ -25,8 +25,10 @@ Antes de começar, você precisa ter instalado:
 Abra seu terminal e clone os três repositórios:
 
 git clone https://github.com/Engenheiros-de-Prompt/Back-End.git
+
 git clone https://github.com/Engenheiros-de-Prompt/Front-End.git
-git clone https://github.com/Engenheiros-de-Prompt/Extensao-FeedBadger.git
+
+git clone https://github.com/Engenheiros-de-Prompt/FeedBadger-Extension.git
 
 ---
 
